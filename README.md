@@ -262,7 +262,7 @@ I'm a software engineer focused on building robust, scalable systems across the 
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3 align="left">Autonomous Document RAG & Conversational Knowledge Engine</h3>
       <p align="left">Context-grounded PDF document RAG engine combining LangChain ingestion, Pinecone dense vector indexing, and ultra-low-latency Groq LLaMA-3.3-70B inference with an interactive Streamlit UI.</p>
       <br/>
@@ -270,8 +270,17 @@ I'm a software engineer focused on building robust, scalable systems across the 
         <img src="https://img.shields.io/badge/View_Repo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View Repo" />
       </a>
     </td>
+    <td width="50%" valign="top">
+      <h3 align="left">AtlasBiz AI – Autonomous Business Intelligence & Decision-Support Platform</h3>
+      <p align="left">Autonomous BI and decision-support platform featuring a multi-step LangGraph DuckDB SQL agent, Holt-Winters forecasting, K-Means RFM segmentation, churn prediction, and executive PDF/Excel exports.</p>
+      <br/>
+      <a href="https://github.com/dharaniathananchayan/atlasbiz">
+        <img src="https://img.shields.io/badge/View_Repo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View Repo" />
+      </a>
+    </td>
   </tr>
 </table>
+
 ---
 
 ## 🟣 Experience
