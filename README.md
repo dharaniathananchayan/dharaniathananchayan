@@ -279,6 +279,16 @@ I'm a software engineer focused on building robust, scalable systems across the 
       </a>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3 align="left">MedFusion AI – Multimodal Clinical Decision Support & Medical Assistant</h3>
+      <p align="left">Multimodal clinical decision support system fusing BiomedCLIP imaging analysis and EHR notes via open-weight Hugging Face LLMs, HIPAA Safe Harbor de-identification, and clinical NER triage.</p>
+      <br/>
+      <a href="https://github.com/dharaniathananchayan/medfusion">
+        <img src="https://img.shields.io/badge/View_Repo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View Repo" />
+      </a>
+    </td>
+  </tr>
 </table>
 
 ---
